@@ -65,7 +65,7 @@ btn.onclick=async()=>{
   car.addEventListener("characteristicvaluechanged",e=>{
    const r=new TextDecoder().decode(e.target.value);
    if(r==="OK")dire("Porte ouverte.","ok");
-   else if(r==="BLOQUE")dire("Trop d’erreurs. Attends 30 secondes.","bad");
+   else if(r==="BLOQUE")dire("Trop d’erreurs. Attends 10 minutes.","bad");
    else dire("Code incorrect.","bad");
   });
   btn.classList.add("on");btn.textContent="Connecté";dire("Entre le code.");
